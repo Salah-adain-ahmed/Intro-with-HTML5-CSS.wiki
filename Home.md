@@ -1,2 +1,2 @@
- # Welcome to the Intro-with-HTML5-CSS wiki! # # Welcome to the Intro-with-HTML5-CSS wiki!
+ # Welcome to the Intro-with-HTML5-CSS wiki! 
 It is a homework for a university to create an account on GitHub and upload to it a project showing a brief profile of the original user in HTML and CSS, and then link one or more individuals to work on the project and give him full powers to edit and delete.
